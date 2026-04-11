@@ -1,0 +1,7 @@
+what is numpy
+
+numpy is a python library that provides multidimensional array object various derived odject
+array in numpy is 1D 2D 3D array or multidimensional array also here  Array use less memory then list and array is faster than list and also more uses then list List is like [1,2,3,4,5,6]   but  array is like [1 2 3 4 5 6]
+numpy have special type of arrays 
+zeros  ones  range  evenly spaced
+
